@@ -70,7 +70,7 @@ Se define una zona con una latitud y una longitud mínimas y máximas, que se pu
 
 ### Dentro de la zona
 
-![Personaje controlado con los sensores](Imagenes/funcionamiento.gif)
+![Personaje controlado con los sensores](imagenes/funcionamiento.gif)
 
 El personaje responde a los movimientos del móvil mientras el panel muestra los valores en directo. Se puede observar que:
 
@@ -80,6 +80,6 @@ El personaje responde a los movimientos del móvil mientras el panel muestra los
 
 ### Fuera de la zona
 
-![Personaje fuera de la zona permitida](Imagenes/fuera_de_rango.gif)
+![Personaje fuera de la zona permitida](imagenes/fuera_de_rango.gif)
 
 Como el móvil está fuera del rango permitido, no funciona: el personaje no hace caso al acelerómetro y, pasados unos segundos, muere y se queda en el suelo.
