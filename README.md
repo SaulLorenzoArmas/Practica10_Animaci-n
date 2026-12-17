@@ -3,9 +3,9 @@ Este es el repositorio de la práctica de Sensores. En ella se usan los sensores
 
 ## Scripts
 
-- [`ActivacionSensores.cs`](Scripts/ActivacionSensores.cs): activa los sensores y muestra sus valores en pantalla.
-- [`ControlSensores.cs`](Scripts/ControlSensores.cs): controla el personaje con los sensores.
-- [`SeguimientoCamara.cs`](Scripts/SeguimientoCamara.cs): hace que la cámara siga al personaje.
+- [`ActivacionSensores.cs`](scripts/ActivacionSensores.cs): activa los sensores y muestra sus valores en pantalla.
+- [`ControlSensores.cs`](scripts/ControlSensores.cs): controla el personaje con los sensores.
+- [`SeguimientoCamara.cs`](scripts/SeguimientoCamara.cs): hace que la cámara siga al personaje.
 
 ## Ejercicio 1: Mostrar los sensores
 
